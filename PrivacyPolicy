@@ -1,0 +1,473 @@
+# PRIVACY POLICY
+
+**Last Updated:** August 28, 2026
+**Effective Date:** August 28, 2026
+
+This Privacy Policy explains how **OnoDev** ("OnoDev", "we", "us", or "our") collects, uses, stores, protects, and otherwise processes information when you use the **Namaz Vakti 365** mobile application (the "App").
+
+Namaz Vakti 365 is designed to provide Islamic religious tools and content, including prayer times, prayer notifications, Quran-related features, Qibla-related functionality, dhikr and religious content, Hajj and Umrah information, personalized reminders, and optional premium features.
+
+By using the App, you acknowledge the practices described in this Privacy Policy.
+
+---
+
+## 1. DATA CONTROLLER
+
+The entity responsible for the processing of personal data through the App is:
+
+**Developer / Company:** OnoDev
+**App:** Namaz Vakti 365
+**Privacy Contact:** [onodev.developer@gmail.com]
+
+If you have questions regarding privacy or your personal data, you may contact us using the privacy contact information above.
+
+---
+
+# 2. INFORMATION WE MAY COLLECT
+
+The information we collect depends on the features you use and the permissions you grant.
+
+We aim to follow the principles of data minimization and purpose limitation and do not intentionally collect personal information that is unnecessary for providing the App's functionality.
+
+### 2.1 Account Information
+
+If you create an account, we may process information such as:
+
+* Email address
+* Display name or name associated with your account
+* Authentication identifiers
+* Sign-in provider information
+* Account creation and authentication information
+
+If you use a third-party authentication provider, such as Google Sign-In, we may receive information that the provider makes available to us according to your authorization and that provider's policies.
+
+---
+
+## 2.2 User Preferences and App Data
+
+Depending on the features you use, the App may store information associated with your account or device, such as:
+
+* Prayer preferences
+* Selected calculation methods
+* Selected location or city
+* Notification preferences
+* Selected language
+* Theme preferences
+* Quran reading or listening progress
+* Selected reciter or audio preferences
+* Dhikr-related progress
+* Religious reminders
+* Prayer tracking information
+* Kaza / missed-prayer tracking information
+* Badge or achievement progress
+* App settings and personalization preferences
+* Subscription-related status
+
+Some information may be stored locally on your device. Where synchronization is enabled, certain information may also be stored in our cloud infrastructure.
+
+---
+
+# 3. LOCATION INFORMATION
+
+Some App features may require location information to provide accurate prayer times, Qibla-related functionality, or location-based religious features.
+
+Depending on your device and settings, location information may be obtained through:
+
+* GPS
+* Network-based location
+* Device-provided location services
+* A location or city selected manually by you
+
+You can generally disable location access through your device settings.
+
+If you deny location permission, some location-dependent functionality may not work correctly. Where technically possible, the App may allow you to manually select a location instead.
+
+We do not intend to use precise location information for unrelated purposes such as selling your location history to third parties.
+
+---
+
+# 4. NOTIFICATIONS
+
+If you enable notifications, the App may send notifications related to:
+
+* Prayer times
+* Prayer reminders
+* Pre-prayer reminders
+* Religious reminders
+* Quran-related reminders
+* Other features or reminders that you explicitly enable
+
+Notifications are controlled by your device and App settings.
+
+You may disable notifications at any time through the App or your device settings.
+
+---
+
+# 5. FIREBASE AND CLOUD SERVICES
+
+The App may use services provided by Google Firebase for functions such as:
+
+* Authentication
+* Cloud database functionality
+* Secure synchronization
+* Push notifications
+* Application infrastructure
+* Security and reliability
+
+Depending on the Firebase services enabled in the current version of the App, relevant information may be processed by Google as a service provider.
+
+Firebase-related processing is subject to Google's applicable privacy terms and policies.
+
+We configure these services according to the needs of the App and seek to limit the information transmitted to what is reasonably necessary for the relevant functionality.
+
+---
+
+# 6. ANALYTICS, CRASH REPORTING AND DIAGNOSTICS
+
+The App may use analytics, crash reporting, performance monitoring, or similar technical services to help us:
+
+* Detect crashes
+* Diagnose technical problems
+* Improve application stability
+* Understand general application usage
+* Improve performance
+* Detect abnormal or fraudulent activity
+
+Where such services are used, they may process technical information such as:
+
+* Device type
+* Operating system version
+* App version
+* Approximate region
+* Diagnostic information
+* Crash information
+* Technical identifiers
+* General usage information
+
+We do not intentionally use diagnostic services to collect the content of your private religious activities unless explicitly described elsewhere in this Privacy Policy.
+
+---
+
+# 7. ADVERTISING
+
+The free version of the App may display advertisements.
+
+Advertising providers may process certain information necessary to display, measure, or personalize advertisements, depending on the configuration of the App and applicable consent requirements.
+
+Such information may include:
+
+* Advertising identifiers
+* Device information
+* Approximate location
+* General interaction information
+* Advertising-related technical information
+
+Where required by applicable law, we will request appropriate consent before using information for personalized advertising.
+
+You may also be able to limit advertising personalization through your device settings.
+
+Third-party advertising providers operate under their own privacy policies.
+
+---
+
+# 8. IN-APP PURCHASES AND SUBSCRIPTIONS
+
+The App may offer paid subscriptions or premium features, including **Pro** and/or **Pro+** functionality.
+
+Payments are processed through the relevant app store or authorized payment platform, such as:
+
+* Apple App Store
+* Google Play Store
+* Other authorized payment services, where applicable
+
+We generally do not receive or store your complete credit/debit card number through the App.
+
+Payment providers may provide us with information necessary to determine subscription status, such as:
+
+* Product purchased
+* Subscription status
+* Purchase date
+* Renewal or expiration information
+* Transaction or entitlement identifiers
+
+Subscription management and billing are also subject to the applicable store's terms and policies.
+
+---
+
+# 9. REVENUECAT
+
+Where RevenueCat is used to manage subscription entitlements, RevenueCat may process information necessary to determine and synchronize your subscription status.
+
+This may include:
+
+* App user identifier
+* Purchase information
+* Product identifier
+* Subscription status
+* Entitlement status
+* Transaction-related information
+
+RevenueCat processes information according to its own privacy practices and applicable contractual obligations.
+
+We use subscription information primarily to provide the premium features associated with your purchase.
+
+---
+
+# 10. QURAN, RELIGIOUS CONTENT AND PERSONAL TRACKING
+
+The App may allow you to interact with religious content and personal religious tracking features.
+
+Examples may include:
+
+* Quran reading progress
+* Quran listening progress
+* Dhikr progress
+* Prayer tracking
+* Missed-prayer / Kaza tracking
+* Religious reminders
+* Esmaül Hüsna
+* Hajj and Umrah information
+* Other Islamic educational content
+
+Some of these records may be personal information because they may reveal information about your use of religious services.
+
+We process such information only for providing the relevant App functionality, synchronization, personalization, and related service purposes.
+
+We do not sell your religious activity or personal religious tracking information.
+
+---
+
+# 11. QIBLA AND PRAYER CALCULATIONS
+
+Prayer times and Qibla calculations may use information such as:
+
+* Location
+* Date
+* Time
+* Time zone
+* Calculation method
+* Device settings
+
+These calculations are intended to provide practical assistance.
+
+Prayer times can vary depending on calculation methods, geographical assumptions, local religious authorities, and other factors.
+
+You remain responsible for determining which calculation method and religious authority is appropriate for you.
+
+---
+
+# 12. KAABA / MASJID AL-HARAM CONTENT
+
+The App may provide information related to the Kaaba, Masjid al-Haram, Hajj, and Umrah.
+
+The App may also provide or plan to provide a live viewing feature related to Masjid al-Haram / Quran TV.
+
+At the current time, the live video portion of this feature may be temporarily unavailable and displayed as **"Coming Soon"**.
+
+The App does not claim ownership of third-party broadcast content merely because such content may be publicly accessible.
+
+Where third-party content or viewing services are used, they remain subject to the applicable rights, licenses, and terms of the relevant content provider.
+
+---
+
+# 13. THIRD-PARTY SERVICES
+
+The App may integrate or interact with third-party services, including but not limited to:
+
+* Google Firebase
+* Google Sign-In
+* Google Play
+* Apple App Store
+* RevenueCat
+* Advertising providers
+* Notification services
+* Video or content providers
+* Other infrastructure or service providers necessary to operate the App
+
+Third-party services may process information according to their own privacy policies.
+
+We recommend reviewing the privacy policies of third-party providers when you use functionality that relies on those services.
+
+---
+
+# 14. HOW WE USE INFORMATION
+
+We may use information to:
+
+1. Provide and operate the App.
+2. Create and manage user accounts.
+3. Synchronize user settings and progress.
+4. Provide prayer times.
+5. Provide Qibla-related functionality.
+6. Send requested notifications and reminders.
+7. Provide Quran and religious content.
+8. Provide Hajj and Umrah information.
+9. Provide subscription and premium functionality.
+10. Process and verify subscription entitlements.
+11. Improve App performance and reliability.
+12. Diagnose crashes and technical problems.
+13. Prevent fraud, abuse, or unauthorized use.
+14. Comply with legal obligations.
+15. Respond to support requests.
+16. Protect the rights, security, and property of users and OnoDev.
+17. Improve existing features and develop new features.
+
+We do not sell personal information for monetary consideration.
+
+---
+
+# 15. LEGAL BASES FOR PROCESSING
+
+Where GDPR or similar privacy legislation applies, our legal basis for processing may include:
+
+### Performance of a contract
+
+Where processing is necessary to provide a feature or service you request.
+
+### Consent
+
+Where you voluntarily provide consent, such as certain optional permissions or personalized advertising.
+
+You may withdraw consent where applicable.
+
+### Legitimate interests
+
+Where processing is reasonably necessary for purposes such as:
+
+* Security
+* Fraud prevention
+* Service improvement
+* Technical diagnostics
+* Protecting our systems
+* Maintaining service reliability
+
+Where we rely on legitimate interests, we consider the impact on your rights and interests.
+
+### Legal obligations
+
+Where processing is necessary to comply with applicable law or legal requirements.
+
+---
+
+# 16. DATA RETENTION
+
+We retain personal information only for as long as reasonably necessary for the purposes described in this Privacy Policy, unless a longer period is required by law.
+
+Retention periods may vary depending on:
+
+* The type of information
+* The purpose for which it was collected
+* Whether you maintain an account
+* Legal or regulatory requirements
+* Security and fraud-prevention requirements
+* Resolution of disputes
+
+When information is no longer required, we may delete or anonymize it.
+
+---
+
+# 17. ACCOUNT DELETION
+
+You may request deletion of your account and associated personal information.
+
+Where account deletion functionality is provided inside the App, you may use the relevant account settings.
+
+We may also provide an external account deletion request mechanism.
+
+When an account is deleted, we will take reasonable steps to delete associated personal information, subject to information that we are legally required or legitimately permitted to retain.
+
+Some information may need to be retained for:
+
+* Legal compliance
+* Tax or accounting requirements
+* Fraud prevention
+* Security
+* Dispute resolution
+* Enforcement of agreements
+
+Such retained information will not be used for unrelated purposes.
+
+---
+
+# 18. YOUR PRIVACY RIGHTS
+
+Depending on your jurisdiction, you may have rights including:
+
+* Right to know whether we process your personal data
+* Right to access your personal data
+* Right to correct inaccurate information
+* Right to request deletion
+* Right to restrict processing
+* Right to object to certain processing
+* Right to data portability
+* Right to withdraw consent
+* Right to lodge a complaint with a relevant data protection authority
+
+These rights are subject to applicable legal limitations.
+
+To exercise your rights, contact:
+
+**Privacy Contact:** [[privacy@yourdomain.com](mailto:privacy@yourdomain.com)]
+
+We may need to verify your identity before completing certain requests.
+
+---
+
+# 19. INTERNATIONAL DATA TRANSFERS
+
+Because we may use global technology and infrastructure providers, your information may be processed in countries other than the country where you live.
+
+Where applicable law requires safeguards for international transfers, we will seek to use appropriate mechanisms, contractual safeguards, or other legally recognized transfer mechanisms.
+
+---
+
+# 20. DATA SECURITY
+
+We use reasonable technical and organizational measures designed to protect information against:
+
+* Unauthorized access
+* Unauthorized disclosure
+* Loss
+* Misuse
+* Alteration
+* Destruction
+
+However, no electronic transmission or storage system can be guaranteed to be completely secure.
+
+You are responsible for protecting your account credentials and device.
+
+---
+
+# 21. CHILDREN'S PRIVACY
+
+The App is not specifically designed as a service directed at children.
+
+We do not knowingly collect personal information from children in violation of applicable law.
+
+If you believe that a child has provided personal information to us in circumstances where such collection is not permitted, please contact us so that we can investigate and take appropriate action.
+
+---
+
+# 22. CHANGES TO THIS PRIVACY POLICY
+
+We may update this Privacy Policy from time to time.
+
+When material changes are made, we may provide notice through the App, website, or another appropriate method.
+
+The "Last Updated" date at the beginning of this Privacy Policy indicates when the latest version became effective.
+
+Your continued use of the App after an updated Privacy Policy becomes effective constitutes acknowledgment of the updated policy, to the extent permitted by applicable law.
+
+---
+
+# 23. CONTACT US
+
+If you have questions, concerns, or requests regarding this Privacy Policy or your personal information, please contact:
+
+**OnoDev**
+**App:** Namaz Vakti 365
+**Privacy Email:** [onodev.developer@gmail.com]
+
+---
+
+**End of Privacy Policy**
